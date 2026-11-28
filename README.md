@@ -126,6 +126,14 @@ One of the biggest hurdles when starting with Nix on a workstation is understand
 - **Zotero**: `home/packages/applications.nix` installs `pkgs.zotero` and places Better BibTeX in the configured Zotero profile. Its pinned Nixpkgs package requires an exception for end-of-life Firefox ESR 140 in `modules/core/packages.nix`; that runtime receives no further security fixes.
 - **Read-only query target**: [flake.nix](flake.nix) also exports `homeConfigurations.giovanni`. This exists strictly for read-only inspection commands like `home-manager news --flake .`. **Never run `nh home switch` or activate this output independently.**
 
+### Screenshots
+
+LumineCapture replaces the Noctalia screenshot shortcuts. `Mod+Shift+S` opens
+the selection and annotation editor; press Enter to copy or Ctrl+S to save.
+`Mod+Shift+F` copies all monitors immediately. Captures default to clipboard
+only; the editor's save action also copies the image. The live configuration is
+[configs/lumine-capture/config.toml](configs/lumine-capture/config.toml).
+
 ### WinBoat and Podman
 
 [modules/core/virtualisation.nix](modules/core/virtualisation.nix) enables Podman on both hosts, including Docker CLI compatibility and DNS on the default network. [home/programs/winboat.nix](home/programs/winboat.nix) installs [WinBoat](https://github.com/winboat-org/winboat), which runs Windows in a virtual machine inside a container. Select Podman in WinBoat's setup; the Nixpkgs WinBoat package supplies Podman Compose and FreeRDP.

@@ -18,6 +18,7 @@ in
     tailtui
     # Desktop applications
     easyeffects
+    lumine-capture
     wayscriber
     obsidian
     playerctl

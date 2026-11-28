@@ -136,6 +136,26 @@
         "type": "github"
       }
     },
+    "lumine-capture": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795851257,
+        "narHash": "sha256-VFUf3wZPUlh2LdJ933Mmyoh7ypV35bN+jGsFu0c9AhI=",
+        "owner": "Netflate",
+        "repo": "LumineCapture",
+        "rev": "87cfb65344aa4a6101e4ceec5d645dcc8cbe8581",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Netflate",
+        "repo": "LumineCapture",
+        "type": "github"
+      }
+    },
     "neovim-nightly-overlay": {
       "inputs": {
         "flake-parts": "flake-parts_2",
@@ -303,6 +323,7 @@
       "inputs": {
         "home-manager": "home-manager",
         "llm-agents": "llm-agents",
+        "lumine-capture": "lumine-capture",
         "neovim-nightly-overlay": "neovim-nightly-overlay",
         "nix-flatpak": "nix-flatpak",
         "nix-index-database": "nix-index-database",

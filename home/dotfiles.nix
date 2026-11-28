@@ -20,6 +20,7 @@ in
       "navi"
       "niri/config.kdl"
       "noctalia/config.toml"
+      "lumine-capture/config.toml"
       "spotify-player"
       "starship.toml"
       "fastfetch"

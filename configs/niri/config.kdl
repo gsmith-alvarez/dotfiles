@@ -296,8 +296,8 @@ binds {
 
     Mod+Ctrl+Shift+R { switch-preset-window-height; }
 
-    Mod+Shift+S hotkey-overlay-title="Screenshot Area" { spawn-sh "noctalia msg screenshot-region"; }
-    Mod+Shift+F hotkey-overlay-title="Screenshot All Monitors" { spawn-sh "noctalia msg screenshot-fullscreen"; }
+    Mod+Shift+S hotkey-overlay-title="Screenshot and Annotate" { spawn "lumine-capture"; }
+    Mod+Shift+F hotkey-overlay-title="Screenshot All Monitors" { spawn "lumine-capture" "-f"; }
 
     Mod+Shift+M { maximize-window-to-edges; }
 

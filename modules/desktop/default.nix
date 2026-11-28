@@ -75,8 +75,6 @@
     adwaita-icon-theme
     wayscriber
     wayscriber-configurator
-    grim
-    slurp
     (tesseract.override { enableLanguages = [ "eng" ]; })
   ];
 

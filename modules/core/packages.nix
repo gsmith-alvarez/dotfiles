@@ -16,6 +16,7 @@
   };
 
   nixpkgs.overlays = [
+    inputs.lumine-capture.overlays.default
     inputs.neovim-nightly-overlay.overlays.default
   ];
 }
