@@ -6,7 +6,7 @@
     enable = true;
     autostart = true;
     # Keep the Niri binding in configs/niri/config.kdl in sync; the shortcut portal may not bind it.
-    shortcut = "control+option+space";
+    shortcut = "control+space";
     model = "parakeet_unified_en";
     language = "en";
     installModel = true;
