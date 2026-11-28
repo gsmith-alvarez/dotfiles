@@ -133,6 +133,8 @@ the selection and annotation editor; press Enter to copy or Ctrl+S to save.
 `Mod+Shift+F` copies all monitors immediately. Captures default to clipboard
 only; the editor's save action also copies the image. The live configuration is
 [configs/lumine-capture/config.toml](configs/lumine-capture/config.toml).
+Home Manager disables the magnifier in LumineCapture's saved tool state on each
+activation, preserving its other saved tool settings.
 
 ### WinBoat and Podman
 
