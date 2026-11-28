@@ -7,25 +7,25 @@
     configDir = "/home/giovanni/.config/syncthing";
     settings = {
       devices = {
-        wolfgang.id = "AT77Z27-FGPEYAL-JVFCXNC-WF5HOZH-4TSR5DJ-J77LAD6-OUANG26-TK4U7QJ";
-        Socialism.id = "GQ4Y26P-7QONPQA-OBJX3ZZ-BTSTNYS-G3432ES-DEY3KDP-ZYDVHME-WD54NAE";
-        easley.id = "5XVG5YY-IBWL6HA-SO75OR4-ZKF43FM-Z4J5OVR-Y7YBR65-DCD3BPC-EDEHIQE";
+        wolfgang = {
+          id = "AT77Z27-FGPEYAL-JVFCXNC-WF5HOZH-4TSR5DJ-J77LAD6-OUANG26-TK4U7QJ";
+          group = "Personal";
+        };
+        easley = {
+          id = "5XVG5YY-IBWL6HA-SO75OR4-ZKF43FM-Z4J5OVR-Y7YBR65-DCD3BPC-EDEHIQE";
+          group = "Personal";
+        };
+        Socialism = {
+          id = "5WLPK6R-QFA7H4G-USGTVLU-3U5CHQV-UURSEIH-FFWCBV5-DAWXK3C-GEM4PAT";
+          introducer = true;
+          group = "Server";
+        };
       };
       folders = {
-        Obsidian = {
-          id = "Obsidian";
-          label = "Obsidian";
-          path = "/home/giovanni/Documents/obsidian_vault";
-          devices = [
-            "wolfgang"
-            "Socialism"
-            "easley"
-          ];
-        };
-        Projects = {
-          id = "Projects";
-          label = "Projects";
-          path = "/home/giovanni/Documents/Projects";
+        Personal = {
+          id = "khtxm-q6gsx";
+          label = "Personal";
+          path = "/home/giovanni/Documents/Personal";
           devices = [
             "wolfgang"
             "Socialism"
@@ -33,7 +33,7 @@
           ];
         };
         School = {
-          id = "School";
+          id = "cjbtr-swm2q";
           label = "School";
           path = "/home/giovanni/Documents/School";
           devices = [
@@ -42,20 +42,10 @@
             "easley"
           ];
         };
-        WorkDocuments = {
-          id = "WorkDocuments";
-          label = "WorkDocuments";
-          path = "/home/giovanni/Documents/WorkDocuments";
-          devices = [
-            "wolfgang"
-            "Socialism"
-            "easley"
-          ];
-        };
-        Textbooks = {
-          id = "chlyf-z2vyh";
-          label = "Textbooks";
-          path = "/home/giovanni/Documents/Textbooks";
+        Music = {
+          id = "m5xdg-99x35";
+          label = "Music";
+          path = "/home/giovanni/Documents/Music";
           devices = [
             "wolfgang"
             "Socialism"
