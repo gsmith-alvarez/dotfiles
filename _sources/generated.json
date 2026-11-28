@@ -91,7 +91,7 @@
     },
     "freecad-fasteners": {
         "cargoLock": null,
-        "date": "2026-11-19",
+        "date": "2026-11-26",
         "extract": null,
         "name": "freecad-fasteners",
         "passthru": null,
@@ -101,13 +101,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "a401d8e1d1d5fff9ebfa8f6e440cf95d82b7e2e2",
-            "sha256": "sha256-ewm9U3ihY+ShGc8ba4/7WWiMm7a3vh/xmJr1wKOUYcY=",
+            "rev": "dfe9c7a88c13aeeaaa0a8d76bfd7e1c54b963af2",
+            "sha256": "sha256-iGS+wPDBJaGflQVALbFTLilyAyLnYLUziQtVUc4uq9o=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/shaise/FreeCAD_FastenersWB.git"
         },
-        "version": "a401d8e1d1d5fff9ebfa8f6e440cf95d82b7e2e2"
+        "version": "dfe9c7a88c13aeeaaa0a8d76bfd7e1c54b963af2"
     },
     "freecad-gears": {
         "cargoLock": null,
@@ -171,7 +171,7 @@
     },
     "freecad-sheetmetal": {
         "cargoLock": null,
-        "date": "2026-11-07",
+        "date": "2026-11-26",
         "extract": null,
         "name": "freecad-sheetmetal",
         "passthru": null,
@@ -181,13 +181,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "c505f5ea60f5e627bc3930ad846f7ba5a1edbb27",
-            "sha256": "sha256-kqOFoDyJzSrBMO/DQSxqkb5trbHvRgY2KfxualsIpEI=",
+            "rev": "6c40458ddf880bfa16ff4fec7c05bf53709afcb3",
+            "sha256": "sha256-WZJ3Au6y4RNkvG2/ZqBlWW56Sq2OD7yiFucO8M2x7f0=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/shaise/FreeCAD_SheetMetal.git"
         },
-        "version": "c505f5ea60f5e627bc3930ad846f7ba5a1edbb27"
+        "version": "6c40458ddf880bfa16ff4fec7c05bf53709afcb3"
     },
     "kicad-board2pdf": {
         "cargoLock": null,
