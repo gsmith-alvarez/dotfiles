@@ -20,7 +20,6 @@ in
       "navi"
       "niri/config.kdl"
       "noctalia/config.toml"
-      "lumine-capture/config.toml"
       "spotify-player"
       "starship.toml"
       "fastfetch"
@@ -30,6 +29,7 @@ in
       "wayscriber"
     ])
     // (links {
+      "LumineCapture/config.toml" = "lumine-capture/config.toml";
       # Sub-paths split because fish writes runtime state (e.g. fish_variables) into ~/.config/fish
       "fish/config.fish" = "fish/config.fish";
       "fish/conf.d" = "fish/conf.d";

@@ -129,12 +129,13 @@ One of the biggest hurdles when starting with Nix on a workstation is understand
 ### Screenshots
 
 LumineCapture replaces the Noctalia screenshot shortcuts. `Mod+Shift+S` opens
-the selection and annotation editor; press Enter to copy or Ctrl+S to save.
-`Mod+Shift+F` copies all monitors immediately. Captures default to clipboard
-only; the editor's save action also copies the image. The live configuration is
-[configs/lumine-capture/config.toml](configs/lumine-capture/config.toml).
-Home Manager disables the magnifier in LumineCapture's saved tool state on each
-activation, preserving its other saved tool settings.
+the selection and annotation editor; Ctrl+C copies, while Ctrl+S saves and
+copies. `Mod+Shift+F` copies all monitors immediately. Its live configuration,
+[configs/lumine-capture/config.toml](configs/lumine-capture/config.toml), is
+linked to `~/.config/LumineCapture/config.toml`. Home Manager disables the
+magnifier in its saved tool state on each activation, preserving its other saved
+tool settings.
+An existing unmanaged config at that path must be moved aside before activation.
 
 ### WinBoat and Podman
 
