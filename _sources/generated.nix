@@ -66,17 +66,17 @@
   };
   freecad-fasteners = {
     pname = "freecad-fasteners";
-    version = "dfe9c7a88c13aeeaaa0a8d76bfd7e1c54b963af2";
+    version = "8fd87fcd4821d7d5082061b8c2f65ebc4ee7985b";
     src = fetchgit {
       url = "https://github.com/shaise/FreeCAD_FastenersWB.git";
-      rev = "dfe9c7a88c13aeeaaa0a8d76bfd7e1c54b963af2";
+      rev = "8fd87fcd4821d7d5082061b8c2f65ebc4ee7985b";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-iGS+wPDBJaGflQVALbFTLilyAyLnYLUziQtVUc4uq9o=";
+      sha256 = "sha256-3gq6AMNf7iPk6LdX7QXROSWlHlfr6SYoovg0xTcLZg0=";
     };
-    date = "2026-11-26";
+    date = "2026-11-29";
   };
   freecad-gears = {
     pname = "freecad-gears";
@@ -122,17 +122,17 @@
   };
   freecad-sheetmetal = {
     pname = "freecad-sheetmetal";
-    version = "6c40458ddf880bfa16ff4fec7c05bf53709afcb3";
+    version = "fdb37c35780a9544238ad12448953fc1098a48d7";
     src = fetchgit {
       url = "https://github.com/shaise/FreeCAD_SheetMetal.git";
-      rev = "6c40458ddf880bfa16ff4fec7c05bf53709afcb3";
+      rev = "fdb37c35780a9544238ad12448953fc1098a48d7";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-WZJ3Au6y4RNkvG2/ZqBlWW56Sq2OD7yiFucO8M2x7f0=";
+      sha256 = "sha256-S925j5/pP379Jot8EoZmX8gt8gIuPay/sK4eCn7LosY=";
     };
-    date = "2026-11-26";
+    date = "2026-11-29";
   };
   kicad-board2pdf = {
     pname = "kicad-board2pdf";
