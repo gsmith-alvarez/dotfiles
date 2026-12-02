@@ -18,6 +18,7 @@
         Socialism = {
           id = "5WLPK6R-QFA7H4G-USGTVLU-3U5CHQV-UURSEIH-FFWCBV5-DAWXK3C-GEM4PAT";
           introducer = true;
+          addresses = [ "tcp://socialism.tailb7b5f7.ts.net:22000" ];
           group = "Server";
         };
       };
@@ -51,6 +52,15 @@
             "Socialism"
             "easley"
           ];
+          Cad = {
+            id = "m2nsv-esxxa";
+            path = "/home/giovanni/Documents/Cad";
+            devices = [
+              "wolfgang"
+              "Socialism"
+              "easley"
+            ];
+          };
         };
       };
     };
