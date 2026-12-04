@@ -31,4 +31,10 @@
       "labs.skip_pauses" = true;
     };
   };
+
+  # Ensure PipeWire/WirePlumber claim audio hardware before Hex opens an ALSA device.
+  systemd.user.services.hex.Unit.After = [
+    "pipewire.service"
+    "wireplumber.service"
+  ];
 }
