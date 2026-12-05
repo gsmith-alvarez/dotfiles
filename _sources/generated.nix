@@ -52,17 +52,17 @@
   };
   freecad-curves = {
     pname = "freecad-curves";
-    version = "d55914005cd06e41d71b76fec5c9cf17dd6c8e9c";
+    version = "304dec2999b252d04a03ce0976675f84b9636c9b";
     src = fetchgit {
       url = "https://github.com/tomate44/CurvesWB.git";
-      rev = "d55914005cd06e41d71b76fec5c9cf17dd6c8e9c";
+      rev = "304dec2999b252d04a03ce0976675f84b9636c9b";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Pwu0uKL88UeouK1a1pe/P18aldaWpitNqlfswQs1J8I=";
+      sha256 = "sha256-KC1bEl9Cyf2AjBu/uGICGzHX3a2b6rJTRPm5AA5miJg=";
     };
-    date = "2026-11-21";
+    date = "2026-12-02";
   };
   freecad-fasteners = {
     pname = "freecad-fasteners";
@@ -108,17 +108,17 @@
   };
   freecad-lattice2 = {
     pname = "freecad-lattice2";
-    version = "9595449b80a634179ecaeae2525b91c93dc52cb1";
+    version = "0fb19ba6d70554159ced857c7495ca2024b4b33e";
     src = fetchgit {
       url = "https://github.com/DeepSOIC/Lattice2.git";
-      rev = "9595449b80a634179ecaeae2525b91c93dc52cb1";
+      rev = "0fb19ba6d70554159ced857c7495ca2024b4b33e";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-FIQtlJj22Dvfn2j4sPC+huAPSCxTOmu6HsaV3rRXUMo=";
+      sha256 = "sha256-1b/MWpJ9z9IKjbrag3/2H9BIzOkuGGM+NBrfRA2PC4w=";
     };
-    date = "2026-07-15";
+    date = "2026-12-01";
   };
   freecad-sheetmetal = {
     pname = "freecad-sheetmetal";
