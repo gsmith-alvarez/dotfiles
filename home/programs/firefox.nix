@@ -147,7 +147,8 @@ in
         "deArrow@ajay.app" = forceInstalledExtension "dearrow";
         "sponsorBlocker@ajay.app" = forceInstalledExtension "sponsorblock";
         "addon@darkreader.org" = forceInstalledExtension "darkreader";
-        "jordanlinkwarden@gmail.com" = forceInstalledExtension "linkwarden";
+        "floccus@handmadeideas.org" = forceInstalledExtension "floccus";
+        "addon@karakeep.app" = forceInstalledExtension "karakeep";
         "qui@s0up4200" = forceInstalledExtension "qui";
         "zotero@chnm.gmu.edu" = zoteroConnectorExtension;
       };
