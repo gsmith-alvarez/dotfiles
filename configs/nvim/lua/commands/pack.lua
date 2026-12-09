@@ -162,7 +162,7 @@ M.setup = {
 				end
 			end
 
-			u.nmap("q", close, "Pack: Cancel Plugin Purge", { buffer = buf, silent = true })
+			u.nmap("q", close, "Pack: Cancel Plugin Purge", { buf = buf, silent = true })
 
 			vim.api.nvim_create_autocmd("BufWriteCmd", {
 				buf = buf,

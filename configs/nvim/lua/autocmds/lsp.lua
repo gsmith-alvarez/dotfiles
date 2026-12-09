@@ -60,14 +60,14 @@ local lsp_attach = function(args)
 
 	-- [[ Keymaps ]]
 	if client:supports_method("textDocument/declaration") then
-		u.nmap("grd", vim.lsp.buf.declaration, "LSP: Declaration", { buffer = args.buf })
+		u.nmap("grd", vim.lsp.buf.declaration, "LSP: Declaration", { buf = args.buf })
 	end
 
 	-- [[ Range Formatting ]]
 	if client:supports_method("textDocument/rangeFormatting") then
 		u.map("x", "<leader>f", function()
 			vim.lsp.buf.format({ bufnr = args.buf })
-		end, "LSP: Format Range", { buffer = args.buf })
+		end, "LSP: Format Range", { buf = args.buf })
 	end
 
 	-- [[ Code Lens ]]

@@ -149,11 +149,11 @@ end
 
 -- Keymaps
 
-local expr = { buffer = true, expr = true, replace_keycodes = false }
+local expr = { buf = 0, expr = true, replace_keycodes = false }
 u.imap("{", open_pair("{}"), "Nix: Pair {} (with ; for bindings)", expr)
 u.imap("[", open_pair("[]"), "Nix: Pair [] (with ; for bindings)", expr)
 u.imap(";", semicolon, "Nix: Step over ;", expr)
 u.imap("<BS>", backspace, "Nix: Delete empty pair", expr)
 
-u.nmap("gf", goto_file, "Nix: Go to file", { buffer = true })
-u.map({ "n", "x" }, "<leader>ce", eval, "Nix: Evaluate expression", { buffer = true })
+u.nmap("gf", goto_file, "Nix: Go to file", { buf = 0 })
+u.map({ "n", "x" }, "<leader>ce", eval, "Nix: Evaluate expression", { buf = 0 })

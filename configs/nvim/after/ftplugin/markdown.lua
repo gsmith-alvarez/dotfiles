@@ -36,11 +36,11 @@ local function autolist_shift_tab()
 end
 
 -- List editing
-u.imap("<Tab>", autolist_tab, "Autolist: Indent", { buffer = true, expr = true })
-u.imap("<S-Tab>", autolist_shift_tab, "Autolist: Dedent", { buffer = true, expr = true })
-u.imap("<CR>", "<CR><cmd>AutolistNewBullet<CR>", "Autolist: New Bullet", { buffer = true })
-u.nmap("o", "o<cmd>AutolistNewBullet<CR>", "Autolist: New Bullet Below", { buffer = true })
-u.nmap("O", "O<cmd>AutolistNewBulletBefore<CR>", "Autolist: New Bullet Above", { buffer = true })
+u.imap("<Tab>", autolist_tab, "Autolist: Indent", { buf = 0, expr = true })
+u.imap("<S-Tab>", autolist_shift_tab, "Autolist: Dedent", { buf = 0, expr = true })
+u.imap("<CR>", "<CR><cmd>AutolistNewBullet<CR>", "Autolist: New Bullet", { buf = 0 })
+u.nmap("o", "o<cmd>AutolistNewBullet<CR>", "Autolist: New Bullet Below", { buf = 0 })
+u.nmap("O", "O<cmd>AutolistNewBulletBefore<CR>", "Autolist: New Bullet Above", { buf = 0 })
 
 u.nmap("<CR>", function()
 	local line = vim.api.nvim_get_current_line()
@@ -51,7 +51,7 @@ u.nmap("<CR>", function()
 	end
 
 	require("mini.jump2d").start(require("mini.jump2d").builtin_opts.word_start)
-end, "Markdown: Toggle Checkbox or Jump", { buffer = true })
+end, "Markdown: Toggle Checkbox or Jump", { buf = 0 })
 
 -- Markdown text helpers
 u.imap("<C-b>", "****<Left><Left>", "Markdown: Bolding")

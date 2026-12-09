@@ -18,7 +18,7 @@ end
 
 vim.api.nvim_create_autocmd("LspAttach", {
 	group = group,
-	buffer = 0,
+	buf = 0,
 	callback = function(args)
 		local client = vim.lsp.get_client_by_id(args.data.client_id)
 		if client and client.name == "ty" then
@@ -30,7 +30,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
 vim.api.nvim_create_autocmd("BufWritePost", {
 	group = group,
-	buffer = 0,
+	buf = 0,
 	callback = request_workspace_diagnostics,
 	desc = "Refresh ty workspace diagnostics",
 })

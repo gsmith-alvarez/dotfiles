@@ -36,7 +36,13 @@ u.map({ "n", "x" }, "k", "v:count == 0 ? 'gk' : 'k'", "Move: Visual Up", { expr 
 u.map({ "n", "x" }, "j", "v:count == 0 ? 'gj' : 'j'", "Move: Visual Down", { expr = true, silent = true })
 
 -- 5. Search enhancements
-u.nmap("<Esc>", "<cmd>nohlsearch<CR>", "Search: Clear Highlight")
+u.nmap("<Esc>", function()
+	vim.cmd.nohlsearch()
+	local mc_ns = vim.api.nvim_create_namespace("nvim.multicursor")
+	if #vim.api.nvim_buf_get_extmarks(0, mc_ns, 0, -1, { limit = 1 }) > 0 then
+		vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1)
+	end
+end, "Clear Search Highlight & Multicursors")
 u.map("n", "n", "'Nn'[v:searchforward] . 'zv'", "Search: Next Result", { expr = true })
 u.map("n", "N", "'nN'[v:searchforward] . 'zv'", "Search: Prev Result", { expr = true })
 u.map({ "x", "o" }, "n", "'Nn'[v:searchforward]", "Search: Next Result", { expr = true })

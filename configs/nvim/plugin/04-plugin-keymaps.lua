@@ -450,7 +450,7 @@ u.nmap("<leader>qw", function()
 	local name = vim.fn.fnamemodify(vim.fn.getcwd(), ":t")
 	sessions.write(name)
 end, "Session: Write (CWD)")
-u.nmap("<leader>qR", "<Cmd>lua MiniSessions.restart()<CR>", "Session: Restart")
+u.nmap("<leader>qR", "<Cmd>restart<CR>", "Session: Restart")
 
 -- 10. Buffer (leader b)
 local new_scratch_buffer = function()
