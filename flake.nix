@@ -53,6 +53,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    luciole = {
+      url = "github:noctalia-dev/luciole";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     lumine-capture = {
       url = "github:Netflate/LumineCapture";
       inputs.nixpkgs.follows = "nixpkgs";
