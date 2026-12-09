@@ -1,4 +1,4 @@
-{ lib, pkgs, ... }:
+{ pkgs, ... }:
 {
   users.users.giovanni = {
     isNormalUser = true;
@@ -11,13 +11,6 @@
       "dialout"
       "plugdev"
     ];
-    # Keep these ahead of Home Manager's package environment.
-    packages = lib.mkBefore (
-      with pkgs;
-      [
-        thunar
-      ]
-    );
 
     shell = pkgs.fish;
   };

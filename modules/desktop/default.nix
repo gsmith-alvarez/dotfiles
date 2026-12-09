@@ -8,6 +8,7 @@
   imports = [
     inputs.noctalia-greeter.nixosModules.default
     inputs.noctalia.nixosModules.default
+    inputs.luciole.nixosModules.default
   ];
 
   # Hardware video acceleration for Firefox and other desktop applications.
@@ -21,6 +22,7 @@
     (_final: prev: {
       noctalia = inputs.noctalia.packages.${prev.stdenv.hostPlatform.system}.default;
       noctalia-greeter = inputs.noctalia-greeter.packages.${prev.stdenv.hostPlatform.system}.default;
+      luciole = inputs.luciole.packages.${prev.stdenv.hostPlatform.system}.default;
       wayscriber =
         inputs.wayscriber.packages.${prev.stdenv.hostPlatform.system}.wayscriber.overrideAttrs
           (_old: {
@@ -47,6 +49,10 @@
   # Programs
   programs = {
     noctalia = {
+      enable = true;
+    };
+
+    luciole = {
       enable = true;
     };
 
@@ -83,6 +89,13 @@
   # Portals
   xdg.portal = {
     enable = true;
-    extraPortals = with pkgs; [ xdg-desktop-portal-gtk ];
+    extraPortals = with pkgs; [
+      luciole
+      xdg-desktop-portal-gtk
+    ];
+    config.niri."org.freedesktop.impl.portal.FileChooser" = [
+      "luciole"
+      "gtk"
+    ];
   };
 }
