@@ -8,10 +8,10 @@
 {
   better-bibtex = {
     pname = "better-bibtex";
-    version = "9.0.77";
+    version = "9.0.81";
     src = fetchurl {
-      url = "https://github.com/retorquere/zotero-better-bibtex/releases/download/v9.0.77/zotero-better-bibtex-9.0.77.xpi";
-      sha256 = "sha256-pfHSuvj/QshXYbej2PZ5n/wwbwgugCTVuDzoDoWSvQs=";
+      url = "https://github.com/retorquere/zotero-better-bibtex/releases/download/v9.0.81/zotero-better-bibtex-9.0.81.xpi";
+      sha256 = "sha256-9IgWwAU2JAiprA6jUQ+wlkq6XekjMPmIflKV8zvGUmw=";
     };
   };
   catppuccin-kicad = {
@@ -66,31 +66,31 @@
   };
   freecad-fasteners = {
     pname = "freecad-fasteners";
-    version = "8fd87fcd4821d7d5082061b8c2f65ebc4ee7985b";
+    version = "101c030a2d86cd9481f981e7efb92a7313135356";
     src = fetchgit {
       url = "https://github.com/shaise/FreeCAD_FastenersWB.git";
-      rev = "8fd87fcd4821d7d5082061b8c2f65ebc4ee7985b";
+      rev = "101c030a2d86cd9481f981e7efb92a7313135356";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-3gq6AMNf7iPk6LdX7QXROSWlHlfr6SYoovg0xTcLZg0=";
+      sha256 = "sha256-zT8Bv/4L02byOd852F5B6NPdxGoJKR1OmA/7fscmoiA=";
     };
-    date = "2026-11-29";
+    date = "2026-12-07";
   };
   freecad-gears = {
     pname = "freecad-gears";
-    version = "4164073946282ee6e88594b0f7d1774a60b04f76";
+    version = "1c2704284f38fc7e72dcc0504546e52467627f66";
     src = fetchgit {
       url = "https://github.com/looooo/freecad.gears.git";
-      rev = "4164073946282ee6e88594b0f7d1774a60b04f76";
+      rev = "1c2704284f38fc7e72dcc0504546e52467627f66";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-OyshOfYmTXnXXlBQxTduoDZhBfU5jPt5JGVc6swUW44=";
+      sha256 = "sha256-37+vw65pV671Xev9vZiL1nmuEBRK56EEe2giKuvD+Qc=";
     };
-    date = "2026-11-12";
+    date = "2026-12-08";
   };
   freecad-kicadstepup = {
     pname = "freecad-kicadstepup";
