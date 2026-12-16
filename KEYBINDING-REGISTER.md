@@ -22,7 +22,7 @@ The current Nix configuration keeps keyboard ownership split by layer:
 - Compositor: `configs/niri/config.kdl`
 - Terminal: `configs/ghostty/config`
 - Editor: `configs/nvim/plugin/03-keymaps.lua` and `configs/nvim/plugin/04-plugin-keymaps.lua`
-- Shell: `configs/fish/config.fish`
+- Shell: `configs/brush/bashrc.sh`
 
 Run the checker after changing one of these layers:
 

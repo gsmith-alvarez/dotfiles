@@ -88,18 +88,10 @@ M.setup = {
     },
     {
         event = "BufWritePre",
-        pattern = "*.fish",
-        action = function(ev)
-            format_buffer(ev, { "fish_indent" })
-        end,
-        desc = "Format Fish with fish_indent",
-    },
-    {
-        event = "BufWritePre",
         pattern = "*",
         action = function()
             local ft = vim.bo.filetype
-            local skip = { lua = true, sh = true, bash = true, fish = true, markdown = true, text = true }
+            local skip = { lua = true, sh = true, bash = true, markdown = true, text = true }
             if not skip[ft] then
                 vim.lsp.buf.format({ async = false, timeout_ms = 2000 })
             end

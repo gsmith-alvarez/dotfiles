@@ -1,7 +1,7 @@
 # Dotfiles Repository Guidelines
 
 ## Core Philosophy
-- **Lean & Native First**: Keep application configurations in their native formats (`.lua`, `.kdl`, `.fish`, `.toml`) under `configs/` and `hosts/<host>/` using out-of-store live symlinks (`home/dotfiles.nix` and `home/hosts/<host>.nix`). Avoid heavy Nix DSL wrappers (`nixvim`, `stylix`, `flake-parts`) that add abstraction layers or require Nix rebuilds for config tweaks.
+- **Lean & Native First**: Keep application configurations in their native formats (`.lua`, `.kdl`, `.sh`, `.toml`) under `configs/` and `hosts/<host>/` using out-of-store live symlinks (`home/dotfiles.nix` and `home/hosts/<host>.nix`). Avoid heavy Nix DSL wrappers (`nixvim`, `stylix`, `flake-parts`) that add abstraction layers or require Nix rebuilds for config tweaks.
 
 ## Repository Architecture & Module Boundaries
 - **Schema & Privilege Separation**:

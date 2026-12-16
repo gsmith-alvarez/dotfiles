@@ -28,4 +28,4 @@ atuin login
 atuin register
 
 # Open interactive search (bound to Ctrl-R)
-# (already configured in fish)
+# (already configured in brush)

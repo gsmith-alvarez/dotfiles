@@ -14,7 +14,6 @@ mini.now(function()
 		"markdown",
 		"markdown_inline",
 		"bash",
-		"fish",
 		"regex",
 		"nix",
 		"python",
@@ -163,7 +162,6 @@ vim.lsp.enable({
 	"yamlls", -- YAML
 	"dockerls", -- Docker
 	"taplo", -- TOML
-	"fish_lsp", -- Fish
 	"nil_ls", -- Nix
 	"rust_analyzer", -- Rust
 	"zls", -- Zig

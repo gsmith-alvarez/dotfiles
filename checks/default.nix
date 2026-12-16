@@ -107,7 +107,7 @@ in
       {
         nativeBuildInputs = [
           pkgs.python3
-          pkgs.fish
+          pkgs.brush
           pkgs.luajit
           pkgs.niri
         ];

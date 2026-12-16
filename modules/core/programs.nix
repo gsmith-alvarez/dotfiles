@@ -14,16 +14,13 @@
       enable = true;
       nix-direnv.enable = true;
     };
-    fish = {
-      enable = true;
-      useBabelfish = true;
-    };
     appimage.enable = true;
     appimage.binfmt = true;
     compsize.enable = true;
     dconf.enable = true;
   };
 
+  environment.shells = [ pkgs.brush ];
   environment.systemPackages = with pkgs; [
     # no setcap wrapper (non-ELF script rejected by ensure-wrapper-integrity); use sudo
     btrfs-heatmap

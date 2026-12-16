@@ -15,7 +15,7 @@ A modular, reproducible NixOS configuration for `wolfgang` (laptop) and `easley`
 | **Compositor** | [niri](https://github.com/YaLTeR/niri) (scrollable-tiling Wayland) | [configs/niri/config.kdl](configs/niri/config.kdl) (live link) |
 | **Desktop Shell** | [Noctalia](https://github.com/noctalia-dev/noctalia) + [Noctalia Greeter](https://github.com/noctalia-dev/noctalia-greeter) | [modules/desktop/default.nix](modules/desktop/default.nix) |
 | **Terminal** | [Ghostty](https://ghostty.org/) | [configs/ghostty/config](configs/ghostty/config) (live link) |
-| **Shell** | [Fish](https://fishshell.com/) + [Starship](https://starship.rs/) + [Atuin](https://atuin.sh/) | [configs/fish/](configs/fish/), [configs/starship.toml](configs/starship.toml) (live links) |
+| **Shell** | [Brush](https://brush.sh/) + [Starship](https://starship.rs/) + [Atuin](https://atuin.sh/) | [configs/brush/](configs/brush/), [configs/starship.toml](configs/starship.toml) (live links) |
 | **Editor** | [Neovim](https://neovim.io/) (via `neovim-nightly-overlay`) | [configs/nvim/](configs/nvim/) (live link) |
 | **File Manager** | [Yazi](https://github.com/sxyazi/yazi) | [home/programs/yazi.nix](home/programs/yazi.nix) (reads [configs/yazi/](configs/yazi/)) |
 | **System Runner** | [nh](https://github.com/viperML/nh) + [Home Manager](https://github.com/nix-community/home-manager) | [modules/core/programs.nix](modules/core/programs.nix), [home/default.nix](home/default.nix) |
@@ -144,11 +144,11 @@ An existing unmanaged config at that path must be moved aside before activation.
 WinBoat currently does **not** support USB passthrough with Podman. See the [upstream known issues](https://github.com/winboat-org/winboat#known-issues-about-container-runtimes).
 
 ### Layer 3: Live Application Configs (Out-of-Store Symlinks)
-- **What it controls**: Fast-iterating application configurations (e.g., Neovim Lua plugins, Niri keybindings, Fish functions and abbreviations, Ghostty terminal settings, and Starship prompt).
+- **What it controls**: Fast-iterating application configurations (e.g., Neovim Lua plugins, Niri keybindings, Brush functions and aliases, Ghostty terminal settings, and Starship prompt).
 - **How it works**: Defined in [home/dotfiles.nix](home/dotfiles.nix) using `lib.file.mkOutOfStoreSymlink` (via [lib/out-of-store.nix](lib/out-of-store.nix)). Instead of copying dotfiles into read-only `/nix/store` derivations, Home Manager creates symlinks pointing directly into `/home/giovanni/dotfiles/configs/...`.
 - **Why this matters**:
   - Editing `configs/niri/config.kdl` takes effect the moment you save (Niri hot-reloads).
-  - Editing `configs/fish/functions/` is active in any new shell tab immediately.
+  - Editing `configs/brush/functions/` is active in any new shell tab immediately.
   - No need to run `nh os switch` or wait for a Nix build just to tweak an editor shortcut!
 
 ### Layer 3b: The Store-Built Hybrid Exceptions
@@ -360,7 +360,7 @@ Runs without root privileges. Checks:
 - Unused variables and dead code (`deadnix --fail`)
 - Nix style anti-patterns (`statix check`)
 - Out-of-store link contract boundaries ([tests/link_contract.py](tests/link_contract.py))
-- Application syntax parsing for TOML, JSON, Fish, and Lua ([tests/config_syntax.py](tests/config_syntax.py))
+- Application syntax parsing for TOML, JSON, Shell, and Lua ([tests/config_syntax.py](tests/config_syntax.py))
 - Niri compositor configuration validation (`niri validate -c ...`)
 - Binary cache and substitution policy consistency ([lib/caches.nix](lib/caches.nix))
 
@@ -400,9 +400,9 @@ nh os switch .
 | **Spawn Temp Package** | `nix-shell -p <pkg>` | Temporary interactive shell |
 | **Dev Shell** | `nix develop` | Enters dev environment with SOPS, age, nixfmt |
 
-### Useful Fish Abbreviations
+### Useful Shell Aliases & Functions
 
-| Abbr | Command | Purpose |
+| Alias | Command | Purpose |
 | :--- | :--- | :--- |
 | `nsw` | `nh os switch` | Rebuild and activate current configuration |
 | `nrb` | `nh os boot` | Configure next boot generation |

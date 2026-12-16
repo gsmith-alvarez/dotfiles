@@ -1,3 +1,4 @@
+# shellcheck shell=bash
 # nfzf - Fuzzy find files and open in EDITOR
 #
 # USAGE:
@@ -8,9 +9,10 @@
 # DEPENDENCIES:
 #   fd, fzf, bat
 
-function nfzf --description "Fuzzy find files and open in EDITOR"
-    set -l files (fd --type f --hidden --exclude .git | fzf -m --preview="bat --color=always {}")
-    if test (count $files) -gt 0
-        $EDITOR $files
-    end
-end
+nfzf() {
+    local -a files=()
+    mapfile -t files < <(fd --type f --hidden --exclude .git | fzf -m --preview="bat --color=always {}")
+    if (( ${#files[@]} > 0 )); then
+        "${EDITOR:-nvim}" "${files[@]}"
+    fi
+}

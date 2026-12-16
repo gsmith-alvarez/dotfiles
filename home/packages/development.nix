@@ -38,7 +38,6 @@ in
       # Language servers
       bash-language-server
       dockerfile-language-server
-      fish-lsp
       lua-language-server
       nil
       typos-lsp

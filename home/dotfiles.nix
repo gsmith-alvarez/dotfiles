@@ -4,13 +4,15 @@ let
     root = "${config.home.homeDirectory}/dotfiles/configs";
     inherit (config.lib.file) mkOutOfStoreSymlink;
     # Replace an existing unmanaged file; this does not resolve competing module definitions.
-    overrides."fish/config.fish".force = true;
+    overrides.".bashrc".force = true;
+    overrides.".bash_profile".force = true;
   };
 in
 {
   xdg.configFile =
     (links [
       "ghostty"
+      "brush"
       "nvim"
       "atuin"
       "bat"
@@ -30,17 +32,17 @@ in
     ])
     // (links {
       "LumineCapture/config.toml" = "lumine-capture/config.toml";
-      # Sub-paths split because fish writes runtime state (e.g. fish_variables) into ~/.config/fish
-      "fish/config.fish" = "fish/config.fish";
-      "fish/conf.d" = "fish/conf.d";
-      "fish/functions" = "fish/functions";
-      "fish/completions" = "fish/completions";
     });
 
-  home.file = links [
-    ".gitconfig"
-    ".gitignore_global"
-  ];
+  home.file =
+    (links [
+      ".gitconfig"
+      ".gitignore_global"
+    ])
+    // (links {
+      ".bashrc" = "brush/bashrc.sh";
+      ".bash_profile" = "brush/bash_profile.sh";
+    });
   xdg.dataFile = links {
     "easyeffects/output/easyeffectpreset.json" = "easy-effects/easyeffectpreset.json";
     "easyeffects/input/Shure SM7B.json" = "easy-effects/Shure SM7B.json";

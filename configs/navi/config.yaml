@@ -23,5 +23,5 @@ client:
   tealdeer: true
 
 shell:
-  command: fish
+  command: brush
 

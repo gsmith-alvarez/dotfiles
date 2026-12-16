@@ -17,11 +17,11 @@ for arg in sys.argv[1:]:
             tomllib.loads(path.read_text())
         elif path.suffix == ".json":
             json.loads(path.read_text())
-        elif path.suffix == ".fish":
-            subprocess.run(["fish", "--no-config", "--no-execute", str(path)], check=True)
+        elif path.suffix == ".sh":
+            subprocess.run(["brush", "--no-config", "--norc", "--noprofile", "-n", str(path)], check=True)
         elif path.suffix == ".lua":
             subprocess.run(["luajit", "-b", str(path), "/dev/null"], check=True)
         else:
             continue
         count += 1
-print(f"Parsed {count} TOML, JSON, Fish and Lua sources (JSONC excluded)")
+print(f"Parsed {count} TOML, JSON, Shell and Lua sources (JSONC excluded)")

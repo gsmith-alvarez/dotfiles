@@ -12,6 +12,6 @@
       "plugdev"
     ];
 
-    shell = pkgs.fish;
+    shell = pkgs.brush;
   };
 }
