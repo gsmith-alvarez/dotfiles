@@ -4,6 +4,10 @@ prepend_keymap = [
 	{ on = "f", run = "plugin jump-to-char", desc = "Jump to char" },
 	{ on = "M", run = "plugin mount", desc = "mount.yazi" },
 	{ on = "C", run = "plugin ouch", desc = "Compress with ouch" },
+	{ on = [ "c", "m" ], run = "plugin chmod", desc = "Chmod on selected files" },
 	{ on = "F", run = "plugin smart-filter", desc = "Smart filter" },
-	{ on = [ "f", "r" ], run = "plugin fr rg", desc = "Search file by content (rg)" },
+	{ on = "<C-f>", run = "plugin fr rg", desc = "Search file by content (rg)" },
+	{ on = "<A-f>", run = "plugin fr rga", desc = "Search inside files/PDFs/archives (rga)" },
+	{ on = "<C-y>", run = "plugin wl-clipboard", desc = "Copy file(s) to system clipboard" },
+	{ on = "<A-y>", run = "plugin drag", desc = "Drag and drop file(s)" },
 ]

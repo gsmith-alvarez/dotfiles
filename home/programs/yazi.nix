@@ -15,11 +15,11 @@ in
   home.packages = with pkgs; [
     exiftool
     mediainfo
+    ripdrag
   ];
 
   programs.yazi = {
     enable = true;
-    enableFishIntegration = false;
     # Configs are read into the store at build time to compose plugins and flavors hermetically.
     # Unlike live out-of-store symlinks, modifying files in configs/yazi/ requires a rebuild.
     initLua = ../../configs/yazi/init.lua;
@@ -37,6 +37,8 @@ in
       ouch = pkgs.yaziPlugins.ouch;
       starship = pkgs.yaziPlugins.starship;
       fr = fr-yazi;
+      wl-clipboard = pkgs.yaziPlugins.wl-clipboard;
+      drag = pkgs.yaziPlugins.drag;
     };
     flavors = {
       catppuccin-mocha =
