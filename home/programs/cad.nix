@@ -1,4 +1,8 @@
-{ pkgs, ... }:
+{
+  pkgs,
+  inputs,
+  ...
+}:
 let
   sources = pkgs.callPackage ../../_sources/generated.nix { };
 
@@ -75,10 +79,55 @@ let
     '';
     inherit (kicadBase) meta;
   };
+
+  betterspicePkg = inputs.betterspice.packages.${pkgs.stdenv.hostPlatform.system}.betterspice;
+
+  betterspiceKicadPluginSrc = pkgs.fetchurl {
+    url = "https://github.com/arwidcool/BetterSPICE/releases/download/kicad-plugin-1.0.0/com.bspicesim.open-in-betterspice-1.0.0.zip";
+    hash = "sha256-rNwYoudVBgKUDfv7Ou9+d+lP21F3mSVImd/govGJ6MY=";
+  };
+
+  betterspiceKicadPython = pkgs.python3.withPackages (ps: [ ps.kicad-python ]);
+
+  # KiCad 10 discovers IPC plugins (plugin.json) in ~/.local/share/kicad/10.0/plugins/, not
+  # nixpkgs' legacy scripting/plugins/ addons path. Switching runtime.type from "python" to "exec"
+  # uses nixpkgs' kicad-python directly instead of KiCad pip-installing into a runtime venv.
+  betterspiceKicadPlugin =
+    pkgs.runCommand "kicad-plugin-open-in-betterspice-1.0.0"
+      {
+        nativeBuildInputs = [
+          pkgs.unzip
+          pkgs.jq
+        ];
+      }
+      ''
+        mkdir -p "$out"
+        unzip -q ${betterspiceKicadPluginSrc} 'plugins/*' -d "$TMPDIR"
+        cp -r "$TMPDIR"/plugins/* "$out/"
+        rm -f "$out/requirements.txt"
+
+        jq '.runtime = { type: "exec" } | .actions |= map(.entrypoint = "open-in-betterspice")' \
+          "$out/plugin.json" > "$out/plugin.json.tmp"
+        mv "$out/plugin.json.tmp" "$out/plugin.json"
+
+        cat > "$out/open-in-betterspice" <<'EOF'
+        #!${pkgs.runtimeShell}
+        unset PYTHONPATH
+        export BETTERSPICE_HOME="''${BETTERSPICE_HOME:-${betterspicePkg}/bin}"
+        exec ${betterspiceKicadPython}/bin/python3 "${placeholder "out"}/open_in_betterspice.py" "$@"
+        EOF
+        chmod +x "$out/open-in-betterspice"
+      '';
 in
 {
   home.packages = [
     freecadWithPlugins
     kicadWithPlugins
+    betterspicePkg
   ];
+
+  xdg.dataFile."kicad/10.0/plugins/com_bspicesim_open-in-betterspice" = {
+    source = betterspiceKicadPlugin;
+    recursive = true;
+  };
 }

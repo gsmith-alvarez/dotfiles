@@ -51,6 +51,7 @@
   zramSwap.enable = true;
 
   hardware = {
+    amdgpu.opencl.enable = true;
     opentabletdriver = {
       enable = true;
       daemon.enable = true;

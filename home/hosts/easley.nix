@@ -1,5 +1,6 @@
 {
   config,
+  pkgs,
   ...
 }:
 let
@@ -10,6 +11,10 @@ in
   imports = [
     ../programs/bitwig.nix
     ../programs/cad.nix
+  ];
+
+  home.packages = [
+    pkgs.pkgsRocm.blender
   ];
 
   xdg.configFile = {

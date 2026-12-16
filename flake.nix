@@ -87,6 +87,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    betterspice = {
+      url = "https://github.com/arwidcool/BetterSPICE/releases/download/betterspice-v1.1.0/betterspice-flake-1.1.0.tar.gz";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
   };
 
   outputs =
@@ -143,7 +148,7 @@
           statix
           deadnix
           python3
-          fish
+          brush
           luajit
           niri
           sops
