@@ -66,17 +66,17 @@
   };
   freecad-fasteners = {
     pname = "freecad-fasteners";
-    version = "f11965c1b800790f458609f241ebba6f61848827";
+    version = "f98c5d6baa57ecfd5d06b70480ef98cb0bc76331";
     src = fetchgit {
       url = "https://github.com/shaise/FreeCAD_FastenersWB.git";
-      rev = "f11965c1b800790f458609f241ebba6f61848827";
+      rev = "f98c5d6baa57ecfd5d06b70480ef98cb0bc76331";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-1gnABbkT0n+CVqfIxWfG4tEJbguHX75/4jGnqRcHvAs=";
+      sha256 = "sha256-bu07TowgF/ru7BUBSa7Dp1Ybx7IpT54Bd89TD1z39cU=";
     };
-    date = "2026-12-13";
+    date = "2026-12-19";
   };
   freecad-gears = {
     pname = "freecad-gears";

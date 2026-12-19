@@ -139,8 +139,7 @@ alias d='fnav down'
 alias z='fnav zoxide'
 alias sg='sgrep'
 
-# Clipboard
-alias copy='wl-copy'
+# Clipboard (`copy` is defined in functions/copy.sh with Wayland + OSC 52 fallback)
 alias paste='wl-paste'
 
 # bat-extras
