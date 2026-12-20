@@ -120,8 +120,8 @@ in
       ];
 
       SearchEngines = {
-        Default = "SearXNG";
-        DefaultPrivate = "SearXNG";
+        Default = "Google";
+        DefaultPrivate = "Google";
         Add = [
           {
             Name = "SearXNG";

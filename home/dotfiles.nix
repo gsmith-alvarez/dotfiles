@@ -42,6 +42,7 @@ in
     // (links {
       ".bashrc" = "brush/bashrc.sh";
       ".bash_profile" = "brush/bash_profile.sh";
+      ".omp/agent/mcp.json" = "omp/mcp.json";
     });
   xdg.dataFile = links {
     "easyeffects/output/easyeffectpreset.json" = "easy-effects/easyeffectpreset.json";
